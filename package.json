@@ -1,0 +1,1 @@
+{"name": "has-cli", "version": "0.1.0", "description": "CLI for hashing strings", "bin": {"has": "./has.js"}, "main": "has.js", "scripts": {"start": "node has.js"}, "keywords": ["hash", "md5", "sha256", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
